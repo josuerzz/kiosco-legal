@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Terms & Conditions - Kiosco App</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Selector de Idioma */
+        .lang-switcher {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .btn-lang {
+            padding: 8px 16px;
+            border: 1px solid #e67e22;
+            background: #fff;
+            color: #e67e22;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .btn-lang.active {
+            background: #e67e22;
+            color: #fff;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #e67e22;
+            padding-bottom: 10px;
+        }
+
+        strong {
+            color: #2c3e50;
+            display: block;
+            margin-top: 25px;
+            font-size: 1.2em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #eee;
+            margin: 30px 0;
+        }
+
+        .footer {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            text-align: center;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="lang-switcher">
+            <button class="btn-lang active" onclick="setLanguage('es')">Español</button>
+            <button class="btn-lang" onclick="setLanguage('en')">English</button>
+        </div>
+
+        <div id="lang-es">
+            <h1>Términos y Condiciones</h1>
+            <p>Estos términos y condiciones se aplican a la aplicación <strong>Kiosco App</strong> (en adelante, la
+                "Aplicación") para dispositivos móviles, creada por <strong>Josué Rodríguez (operando como Josue Dev
+                    Co)</strong> (en adelante, el "Proveedor de Servicios") como un servicio gratuito.</p>
+
+            <p>Al descargar o utilizar la Aplicación, usted acepta automáticamente estos términos. Se recomienda
+                encarecidamente leerlos y comprenderlos antes de usar la Aplicación.</p>
+
+            <strong>Propiedad Intelectual</strong>
+            <p>Queda estrictamente prohibida la copia o modificación no autorizada de la Aplicación, cualquier parte de
+                la misma o nuestras marcas comerciales. No se permiten intentos de extraer el código fuente, traducir la
+                Aplicación a otros idiomas o crear versiones derivadas. Todos los derechos de propiedad intelectual
+                relacionados con la Aplicación pertenecen al Proveedor de Servicios.</p>
+
+            <strong>Modificaciones del Servicio</strong>
+            <p>El Proveedor de Servicios se reserva el derecho de modificar la Aplicación o cobrar por sus servicios en
+                cualquier momento y por cualquier motivo. Cualquier cargo será comunicado claramente de antemano.</p>
+
+            <strong>Seguridad de Datos e Integridad del Dispositivo</strong>
+            <p>La Aplicación almacena y procesa datos localmente en su dispositivo para proporcionar el Servicio. Es su
+                responsabilidad mantener la seguridad de su teléfono y el acceso a la Aplicación. Se desaconseja el
+                "jailbreak" o "rooting" del dispositivo, ya que puede exponerlo a malware y afectar el funcionamiento
+                correcto de la Aplicación.</p>
+
+            <strong>Uso Offline y Responsabilidad</strong>
+            <p>La Aplicación está diseñada para funcionar <strong>sin conexión activa a internet</strong> en sus
+                funciones principales (gestión local de inventario y ventas). Sin embargo, acciones como la descarga
+                inicial o actualizaciones requerirán conexión a la red.</p>
+
+            <p>Es su responsabilidad asegurar que su dispositivo permanezca cargado y funcional. Si el dispositivo se
+                queda sin batería o sufre daños de hardware y no puede acceder a sus datos locales, el Proveedor de
+                Servicios no se hace responsable por la pérdida de información.</p>
+
+            <strong>Limitación de Responsabilidad</strong>
+            <p>La Aplicación se proporciona "TAL CUAL". El Proveedor de Servicios no acepta responsabilidad por
+                cualquier pérdida, directa o indirecta (incluyendo pérdida financiera o de datos almacenados en la base
+                de datos local), resultante del uso de las funcionalidades de la Aplicación.</p>
+
+            <strong>Actualizaciones y Terminación</strong>
+            <p>Usted acepta recibir actualizaciones de la Aplicación cuando se le ofrezcan. El Proveedor de Servicios
+                puede cesar la prestación del servicio en cualquier momento sin previo aviso. Tras la terminación, los
+                derechos concedidos finalizarán y deberá dejar de usar la Aplicación.</p>
+
+            <p>Estos términos son efectivos a partir del <strong>2026-04-14.</strong></p>
+
+            <strong>Contacto</strong>
+            <p>Si tiene preguntas sobre estos términos, contáctenos en: <a
+                    href="mailto:josuedevco@gmail.com">josuedevco@gmail.com</a>.</p>
+        </div>
+
+        <div id="lang-en" class="hidden">
+            <h1>Terms & Conditions</h1>
+            <p>These terms and conditions apply to the <strong>Kiosco App</strong> (hereby referred to as "Application")
+                for mobile devices that was created by <strong>Josue Rodriguez (operating as Josue Dev Co)</strong>
+                (hereby referred to as "Service Provider") as a Free service.</p>
+
+            <p>Upon downloading or utilizing the Application, you are automatically agreeing to the following terms. It
+                is strongly advised that you thoroughly read and understand these terms prior to using the Application.
+            </p>
+
+            <strong>Intellectual Property</strong>
+            <p>Unauthorized copying, modification of the Application, any part of the Application, or our trademarks is
+                strictly prohibited. Any attempts to extract the source code of the Application, translate the
+                Application into other languages, or create derivative versions are not permitted. All trademarks,
+                copyrights, database rights, and other intellectual property rights related to the Application remain
+                the property of the Service Provider.</p>
+
+            <strong>Service Modifications</strong>
+            <p>The Service Provider reserves the right to modify the Application or charge for their services at any
+                time and for any reason. Any charges will be clearly communicated to you.</p>
+
+            <strong>Data Security & Device Integrity</strong>
+            <p>The Application stores and processes data locally on your device to provide the Service. It is your
+                responsibility to maintain the security of your phone. The Service Provider strongly advise against
+                jailbreaking or rooting your phone, as it could expose your device to malware and affect correct
+                functionality.</p>
+
+            <strong>Offline Usage & Responsibility</strong>
+            <p>The Application is designed to function <strong>without an active internet connection</strong> for its
+                core features. However, downloading the Application or receiving updates will require an active internet
+                connection.</p>
+
+            <p>It is your sole responsibility to ensure that your device remains charged and functional. If your device
+                runs out of battery or suffers hardware damage, the Service Provider cannot be held responsible for any
+                loss of information.</p>
+
+            <strong>Limitation of Liability</strong>
+            <p>The Application is provided "AS IS". The Service Provider accepts no liability for any loss, direct or
+                indirect (including financial loss or loss of data stored in the local database), that you experience as
+                a result of using the Application.</p>
+
+            <strong>Updates & Termination</strong>
+            <p>You agree to always accept updates to the application when offered. The Service Provider may cease
+                providing the application at any time without prior notice. Upon termination, your rights to use the
+                application will end.</p>
+
+            <p>These terms and conditions are effective as of <strong>2026-04-14.</strong></p>
+
+            <strong>Contact Us</strong>
+            <p>If you have any questions or suggestions, please contact us at <a
+                    href="mailto:josuedevco@gmail.com">josuedevco@gmail.com</a>.</p>
+        </div>
+
+        <hr>
+
+        <div class="footer">
+            <p>© 2026 Kiosco App - Desarrollado por Josué Rodríguez (Josue Dev Co)</p>
+        </div>
+    </div>
+
+    <script>
+        function setLanguage(lang) {
+            const es = document.getElementById('lang-es');
+            const en = document.getElementById('lang-en');
+            const buttons = document.querySelectorAll('.btn-lang');
+
+            if (lang === 'es') {
+                es.classList.remove('hidden');
+                en.classList.add('hidden');
+                buttons[0].classList.add('active');
+                buttons[1].classList.remove('active');
+            } else {
+                es.classList.add('hidden');
+                en.classList.remove('hidden');
+                buttons[0].classList.remove('active');
+                buttons[1].classList.add('active');
+            }
+        }
+    </script>
+</body>
+
+</html>
